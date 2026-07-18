@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Pamperia — thoughtful home appliances designed for better everyday living." />
+  <title>Pamperia — Designed for Everyday Living</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,500;0,600;0,700;1,600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="Pamperia home">
+      <img class="brand-logo" src="assets/pamperia-logo.png" alt="Pamperia">
+    </a>
+
+    <nav class="desktop-nav" aria-label="Primary navigation">
+      <a href="#top">Home</a>
+      <a href="#about">About</a>
+      <a href="#products">Products</a>
+      <a href="products.html">Catalogue</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a class="header-cta" href="products.html">View catalogue <span>↗</span></a>
+
+    <button class="menu-button" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+
+    <div class="mobile-menu" aria-hidden="true">
+      <a href="#top">Home</a>
+      <a href="#about">About</a>
+      <a href="#products">Products</a>
+      <a href="products.html">Catalogue</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span></span> Designed for better living</div>
+        <h1>Everyday comfort,<br><em>beautifully refined.</em></h1>
+        <p>Pamperia creates thoughtfully designed home appliances that bring clarity, comfort, and dependable performance into modern life.</p>
+      </div>
+
+      <div class="hero-visual reveal" data-delay="150" aria-label="Interactive Pamperia water pump product view">
+        <div class="product-stage">
+          <div class="stage-glow" aria-hidden="true"></div>
+          <div class="hero-orbit orbit-one" aria-hidden="true"></div>
+          <div class="hero-orbit orbit-two" aria-hidden="true"></div>
+          <span class="orbit-label orbit-label-one">Reliable flow</span>
+          <span class="orbit-label orbit-label-two">Built to last</span>
+          <div class="pump-wrap" id="pump-view">
+            <img class="hero-pump" src="assets/pamperia-pump.png" alt="Blue Pamperia electric water pump" draggable="false">
+          </div>
+          <div class="hero-shadow" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <div class="hero-bottom reveal" data-delay="250">
+        <div class="scroll-cue"><span></span> Scroll to explore</div>
+      </div>
+    </section>
+
+    <section class="intro section" id="about">
+      <div class="section-kicker reveal">01 — About Pamperia</div>
+      <div class="intro-grid">
+        <h2 class="reveal">Made to feel at home<br>in <em>your home.</em></h2>
+        <div class="intro-copy reveal" data-delay="100">
+          <p>We believe great appliances should make life easier without asking for attention. That is why every Pamperia product balances intuitive functionality, lasting quality, and a calm visual presence.</p>
+          <a class="text-link" href="#products">View our products <span>→</span></a>
+        </div>
+      </div>
+      <div class="principles reveal" data-delay="150">
+        <div><strong>01</strong><span>Purposeful design</span></div>
+        <div><strong>02</strong><span>Reliable performance</span></div>
+        <div><strong>03</strong><span>Effortless experience</span></div>
+      </div>
+    </section>
+
+    <section class="products section" id="products">
+      <div class="section-heading reveal">
+        <div>
+          <div class="section-kicker">02 — Our products</div>
+          <h2>A focused range,<br><em>built to perform.</em></h2>
+        </div>
+        <p>We are building our collection carefully—starting with dependable products that solve real everyday needs.</p>
+      </div>
+
+      <div class="product-collection">
+        <a class="collection-card reveal" data-delay="60" href="products.html#water-pump">
+          <div class="collection-visual">
+            <span class="collection-number">01</span>
+            <img src="assets/water-pump.png" alt="Pamperia compact water pump">
+          </div>
+          <div class="collection-copy">
+            <span>Water systems</span>
+            <h3>Compact Water Pump</h3>
+            <i>↗</i>
+          </div>
+        </a>
+
+        <a class="collection-card reveal" data-delay="120" href="products.html#pump-controller">
+          <div class="collection-visual">
+            <span class="collection-number">02</span>
+            <img src="assets/pump-controller.png" alt="Lian automatic pump controller">
+          </div>
+          <div class="collection-copy">
+            <span>Pump accessories</span>
+            <h3>Automatic Pump Controller</h3>
+            <i>↗</i>
+          </div>
+        </a>
+
+        <a class="collection-card reveal" data-delay="180" href="products.html#power-tape">
+          <div class="collection-visual">
+            <span class="collection-number">03</span>
+            <img src="assets/power-tape.png" alt="Pamperia five metre power tape">
+          </div>
+          <div class="collection-copy">
+            <span>Hand tools</span>
+            <h3>5m Power Tape</h3>
+            <i>↗</i>
+          </div>
+        </a>
+      </div>
+
+      <div class="products-footer reveal" data-delay="220">
+        <p>Explore the complete Pamperia range, specifications, and available models.</p>
+        <a class="primary-button" href="products.html">More products <span>→</span></a>
+      </div>
+    </section>
+
+    <section class="cta-section section" id="contact">
+      <div class="contact-ending reveal">
+        <div class="contact-heading">
+          <span class="section-kicker">03 — Contact</span>
+          <h2>Have a question<br>about our <em>products?</em></h2>
+        </div>
+        <div class="contact-details">
+          <p>For product information, availability, distribution, or partnership enquiries, contact our team directly.</p>
+          <a class="contact-email" href="mailto:hello@pamperia.com">hello@pamperia.com <span>↗</span></a>
+          <div class="contact-meta"><span>Product enquiries</span><span>Distribution</span><span>Partnerships</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <a class="brand footer-brand" href="#top"><img class="brand-logo" src="assets/pamperia-logo.png" alt="Pamperia"></a>
+      <p>Thoughtfully designed appliances<br>for a better everyday.</p>
+      <div class="footer-links">
+        <div><span>Explore</span><a href="#about">About</a><a href="#products">Products</a><a href="#contact">Contact</a></div>
+        <div><span>Connect</span><a href="mailto:hello@pamperia.com">Email</a><a href="#">Instagram</a><a href="#">LinkedIn</a></div>
+      </div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Pamperia. All rights reserved.</span><span>Designed for everyday living.</span><a href="#top">Back to top ↑</a></div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
